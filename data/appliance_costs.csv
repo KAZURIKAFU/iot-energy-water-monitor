@@ -1,0 +1,11 @@
+appliance,monthly_kWh,monthly_cost_Rs
+air_conditioner_1,79.779015,309.08255
+air_conditioner_2,75.09866,290.94977
+fridge,31.24602,121.05438
+laptop,9.869043,38.234978
+television,3.65015,14.141534
+washing_machine,0.56104153,2.173606
+clothes_iron,0.30149874,1.1680765
+water_filter,0.14784442,0.5727838
+kitchen_outlets,0.09281882,0.3596018
+other_unmetered,218.17926,845.2775

@@ -1,0 +1,18 @@
+# Raw iAWE data (too large for GitHub; download separately, see README)
+data/iawe.h5
+data/water_meter.csv
+data/*.tar.gz
+
+# Duplicate raw download folder
+iawe/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db

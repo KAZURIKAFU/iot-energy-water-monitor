@@ -1,0 +1,289 @@
+{
+  "summary": {
+    "period_days": 73,
+    "monthly_bill_rs": 1623,
+    "appliances_tracked": 9,
+    "anomalies_found": 1051,
+    "outages_found": 103,
+    "total_offline_hours": 108.8,
+    "longest_outage_hours": 8.6
+  },
+  "appliance_costs": [
+    {
+      "appliance": "air_conditioner_1",
+      "monthly_kwh": 79.8,
+      "monthly_cost_rs": 309
+    },
+    {
+      "appliance": "air_conditioner_2",
+      "monthly_kwh": 75.1,
+      "monthly_cost_rs": 291
+    },
+    {
+      "appliance": "fridge",
+      "monthly_kwh": 31.2,
+      "monthly_cost_rs": 121
+    },
+    {
+      "appliance": "laptop",
+      "monthly_kwh": 9.9,
+      "monthly_cost_rs": 38
+    },
+    {
+      "appliance": "television",
+      "monthly_kwh": 3.7,
+      "monthly_cost_rs": 14
+    },
+    {
+      "appliance": "washing_machine",
+      "monthly_kwh": 0.6,
+      "monthly_cost_rs": 2
+    },
+    {
+      "appliance": "clothes_iron",
+      "monthly_kwh": 0.3,
+      "monthly_cost_rs": 1
+    },
+    {
+      "appliance": "water_filter",
+      "monthly_kwh": 0.1,
+      "monthly_cost_rs": 1
+    },
+    {
+      "appliance": "kitchen_outlets",
+      "monthly_kwh": 0.1,
+      "monthly_cost_rs": 0
+    },
+    {
+      "appliance": "other_unmetered",
+      "monthly_kwh": 218.2,
+      "monthly_cost_rs": 845
+    }
+  ],
+  "daily_profile": [
+    {
+      "hour": 0,
+      "power_w": 498.9,
+      "water_pulses": 71.7
+    },
+    {
+      "hour": 1,
+      "power_w": 499.3,
+      "water_pulses": 55.3
+    },
+    {
+      "hour": 2,
+      "power_w": 375.7,
+      "water_pulses": 52.4
+    },
+    {
+      "hour": 3,
+      "power_w": 382.3,
+      "water_pulses": 58.6
+    },
+    {
+      "hour": 4,
+      "power_w": 423.3,
+      "water_pulses": 56.1
+    },
+    {
+      "hour": 5,
+      "power_w": 466.3,
+      "water_pulses": 55.5
+    },
+    {
+      "hour": 6,
+      "power_w": 411.6,
+      "water_pulses": 50.1
+    },
+    {
+      "hour": 7,
+      "power_w": 460.0,
+      "water_pulses": 56.9
+    },
+    {
+      "hour": 8,
+      "power_w": 478.6,
+      "water_pulses": 56.1
+    },
+    {
+      "hour": 9,
+      "power_w": 432.1,
+      "water_pulses": 56.3
+    },
+    {
+      "hour": 10,
+      "power_w": 437.8,
+      "water_pulses": 47.0
+    },
+    {
+      "hour": 11,
+      "power_w": 459.0,
+      "water_pulses": 40.3
+    },
+    {
+      "hour": 12,
+      "power_w": 536.9,
+      "water_pulses": 50.6
+    },
+    {
+      "hour": 13,
+      "power_w": 578.5,
+      "water_pulses": 38.9
+    },
+    {
+      "hour": 14,
+      "power_w": 818.8,
+      "water_pulses": 60.8
+    },
+    {
+      "hour": 15,
+      "power_w": 2132.3,
+      "water_pulses": 61.2
+    },
+    {
+      "hour": 16,
+      "power_w": 3168.0,
+      "water_pulses": 57.5
+    },
+    {
+      "hour": 17,
+      "power_w": 1837.6,
+      "water_pulses": 65.4
+    },
+    {
+      "hour": 18,
+      "power_w": 941.3,
+      "water_pulses": 84.3
+    },
+    {
+      "hour": 19,
+      "power_w": 834.6,
+      "water_pulses": 76.7
+    },
+    {
+      "hour": 20,
+      "power_w": 716.2,
+      "water_pulses": 82.1
+    },
+    {
+      "hour": 21,
+      "power_w": 591.3,
+      "water_pulses": 77.9
+    },
+    {
+      "hour": 22,
+      "power_w": 523.0,
+      "water_pulses": 69.2
+    },
+    {
+      "hour": 23,
+      "power_w": 501.7,
+      "water_pulses": 65.3
+    }
+  ],
+  "top_anomalies": [
+    {
+      "time": "2013-05-31 10:52:00",
+      "power_w": 6559,
+      "normal_w": 439,
+      "z": 19.0
+    },
+    {
+      "time": "2013-06-14 08:40:00",
+      "power_w": 8595,
+      "normal_w": 476,
+      "z": 16.2
+    },
+    {
+      "time": "2013-06-14 08:39:00",
+      "power_w": 8554,
+      "normal_w": 476,
+      "z": 16.1
+    },
+    {
+      "time": "2013-06-14 08:38:00",
+      "power_w": 8550,
+      "normal_w": 476,
+      "z": 16.1
+    },
+    {
+      "time": "2013-07-10 02:01:00",
+      "power_w": 3112,
+      "normal_w": 375,
+      "z": 15.9
+    },
+    {
+      "time": "2013-07-10 02:03:00",
+      "power_w": 3103,
+      "normal_w": 375,
+      "z": 15.8
+    },
+    {
+      "time": "2013-07-10 02:00:00",
+      "power_w": 3074,
+      "normal_w": 375,
+      "z": 15.7
+    },
+    {
+      "time": "2013-07-10 02:02:00",
+      "power_w": 3023,
+      "normal_w": 375,
+      "z": 15.4
+    },
+    {
+      "time": "2013-06-14 08:37:00",
+      "power_w": 7647,
+      "normal_w": 476,
+      "z": 14.3
+    },
+    {
+      "time": "2013-05-31 10:51:00",
+      "power_w": 5058,
+      "normal_w": 439,
+      "z": 14.3
+    }
+  ],
+  "longest_outages": [
+    {
+      "start": "2013-06-01 16:40:00",
+      "hours": 8.7
+    },
+    {
+      "start": "2013-07-12 05:12:00",
+      "hours": 7.0
+    },
+    {
+      "start": "2013-06-05 17:54:00",
+      "hours": 5.3
+    },
+    {
+      "start": "2013-06-06 13:55:00",
+      "hours": 4.0
+    },
+    {
+      "start": "2013-06-19 05:28:00",
+      "hours": 3.5
+    },
+    {
+      "start": "2013-06-16 12:06:00",
+      "hours": 3.3
+    },
+    {
+      "start": "2013-06-16 08:09:00",
+      "hours": 2.8
+    },
+    {
+      "start": "2013-06-26 05:16:00",
+      "hours": 2.6
+    },
+    {
+      "start": "2013-06-10 18:46:00",
+      "hours": 2.4
+    },
+    {
+      "start": "2013-08-02 22:20:00",
+      "hours": 2.3
+    }
+  ]
+}

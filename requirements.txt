@@ -1,0 +1,4 @@
+pandas>=2.0
+h5py>=3.10
+tables>=3.9
+hdf5plugin>=4.0
