@@ -6,7 +6,9 @@ proof-of-concept for Indian patent application **No. 202511133374 A**
 Conservation and Behavioral Feedback*, **Filed & Published**).
 
 **Live dashboard:** https://kazurikafu.github.io/iot-energy-water-monitor/dashboard.html
-*(enable GitHub Pages on this repo to activate)*
+
+![Dashboard — bill simulator](assets/dashboard.png)
+![Dashboard — daily rhythm, anomalies & outages](assets/dashboard2.png)
 
 ---
 
@@ -36,11 +38,16 @@ two water-flow meters. Everything in the dashboard is computed from those real m
   This independently matches iAWE's documented ~9-hour outages, and shows the offline conditions
   the patent's offline module is designed for are real.
 
-## Dashboard
+## Interactive dashboard
 
 A static, self-contained `dashboard.html` (data embedded — opens with a double-click, deploys
-to GitHub Pages as-is). Shows the bill split, the by-hour electricity/water profile, the top
-consumption anomalies, and the longest outages.
+to GitHub Pages as-is):
+
+- **Bill simulator** — toggle any appliance off and the monthly bill recomputes live on Delhi's
+  real telescopic slabs, showing rupees saved per month and per year.
+- **Tariff slider** — scale tariffs up or down to see the effect on the bill.
+- **Appliance drill-down** — click an appliance to see its own 24-hour usage profile.
+- Plus the by-hour electricity/water rhythm, top anomalies, and longest outages.
 
 ---
 
@@ -51,13 +58,12 @@ The Python pipeline turns raw iAWE files into the small JSON the dashboard reads
 | Script | Role |
 |---|---|
 | `loader.py` | Reads the iAWE HDF5 directly (h5py), decodes each meter's own column schema, maps meters → appliances. |
-| `appliance_breakdown.py` | Per-appliance energy (kWh) and share of the whole house. |
+| `water_cache.py` | Cleans ~32M raw water pulse rows → per-minute flow (cached). |
 | `cost_layer.py` | Whole-house bill on Delhi's telescopic slabs, split per appliance. |
 | `correlate.py` / `daily_profile.py` | Aligns electricity & water per minute; tests their relationship. |
-| `water_cache.py` | Cleans ~32M raw water pulse rows → per-minute flow (cached). |
 | `anomaly_detect.py` | Flags power far above normal **for its hour of day** (z-score baseline). |
 | `outage_detect.py` | Detects contiguous no-power windows (real grid blackouts). |
-| `build_dashboard_data.py` | Bundles all cached results into `dashboard_data.json`. |
+| `build_dashboard_data.py` | Bundles all results + per-appliance profiles into `dashboard_data.json`. |
 | `build_dashboard.py` | Renders that JSON into the self-contained `dashboard.html`. |
 
 ## Setup & run
@@ -69,7 +75,7 @@ conda activate iawe
 pip install -r requirements.txt
 
 # 2. get the data (not in this repo — ~1.5 GB)
-#    Download iАWE from: https://iawe.github.io  ->  place iawe.h5 and
+#    Download iAWE from: https://iawe.github.io  ->  place iawe.h5 and
 #    water_meter.csv.tar.gz in ./data, then:  tar -xzf data/water_meter.csv.tar.gz -C data
 
 # 3. run the pipeline
